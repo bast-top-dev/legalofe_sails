@@ -1,0 +1,38 @@
+2025-10-16 01:46:31.905 ERROR error: ReferenceError: Can't find variable: URLSearchParams 
+2025-10-16 01:46:31.905 ERROR error: http://legalofe.com/min/production-1.5.11.min.js @ <1:899595> 
+2025-10-16 01:46:31.905 ERROR error: undefined 
+2025-10-16 01:46:32.063 ERROR error: ReferenceError: Can't find variable: URLSearchParams 
+2025-10-16 01:46:32.063 ERROR error: http://legalofe.com/min/production-1.5.11.min.js @ <1:2796> 
+2025-10-16 01:46:32.063 ERROR error: undefined 
+2025-10-16 10:35:21.050 ERROR error: Sending 500 ("Server Error") response: 
+ TypeError: /home2/legalofe/public_html/lega/views/pages/stats.ejs:21
+    19|       <% album.forEach(entry => { %>
+    20|       <tr>
+ >> 21|         <td><%= entry.player.Nome %></td>
+    22|         <td class="has-text-centered">
+    23|           <%- include('../partials/player-role', { role: entry.player.Ruolo }) %>
+    24|         </td>
+
+Cannot read property 'Nome' of null
+    at album.forEach.entry (eval at compile (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/ejs/lib/ejs.js:549:12), <anonymous>:14:39)
+    at Array.forEach (<anonymous>)
+    at eval (eval at compile (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/ejs/lib/ejs.js:549:12), <anonymous>:11:14)
+    at returnedFn (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/ejs/lib/ejs.js:580:17)
+    at tryHandleCache (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/ejs/lib/ejs.js:223:34)
+    at Object.exports.renderFile (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/ejs/lib/ejs.js:437:10)
+    at Hook.renderFile (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/sails/lib/hooks/views/default-view-rendering-fn.js:60:7)
+    at SailsView.wrapper [as engine] (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/@sailshq/lodash/lib/index.js:3282:19)
+    at SailsView.render (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/express/lib/view.js:135:8)
+    at tryRender (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/express/lib/application.js:640:10)
+    at Function.render (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/express/lib/application.js:592:3)
+    at ServerResponse.render (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/express/lib/response.js:1012:7)
+    at ServerResponse.res.view (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/sails/lib/hooks/views/res.view.js:336:16)
+    at /home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/machine-as-action/lib/machine-as-action.js:1013:30
+    at afterwards (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/machine-as-action/lib/machine-as-action.js:1025:17)
+    at _waitForSimulatedLatencyIfRelevant (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/machine-as-action/lib/machine-as-action.js:620:50)
+    at Object.respondApropos [as success] (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/machine-as-action/lib/machine-as-action.js:622:11)
+    at /home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/machine/lib/private/help-build-machine.js:1517:30
+    at proceedToFinalAfterExecLC (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/parley/lib/private/Deferred.js:1155:14)
+    at proceedToInterceptsAndChecks (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/parley/lib/private/Deferred.js:913:12)
+    at proceedToAfterExecSpinlocks (/home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/parley/lib/private/Deferred.js:845:10)
+    at /home2/legalofe/nodevenv/public_html/lega/10/lib/node_modules/parley/lib/private/Deferred.js:303:7 

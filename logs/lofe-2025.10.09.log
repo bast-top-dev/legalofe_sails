@@ -1,0 +1,25 @@
+2025-10-09 14:51:12.468 ERROR error: ** Grunt :: An error occurred. ** 
+2025-10-09 14:51:12.468 ERROR error: 
+------------------------------------------------------------------------
+Aborted due to warnings.
+Running "cssmin:dist" (cssmin) task
+Warning: Unable to read ".tmp/public/concat/production.css" file (Error code: ENOENT). 
+------------------------------------------------------------------------ 
+2025-10-09 14:51:12.468 ERROR error: Looks like a Grunt error occurred-- 
+2025-10-09 14:51:12.468 ERROR error: Please fix it, then **restart Sails** to resume watching for changes to assets: 
+2025-10-09 14:51:12.468 ERROR error:      CTRL+C, then `sails lift` 
+2025-10-09 14:51:12.468 ERROR error: Or if you're stuck, check out the troubleshooting tips below. 
+2025-10-09 14:51:12.468 ERROR error: Troubleshooting tips: 
+2025-10-09 14:51:12.468 ERROR error:  
+2025-10-09 14:51:12.468 ERROR error:  *-> Are "grunt" and any custom Grunt plugins you're using installed in this project? 
+2025-10-09 14:51:12.468 ERROR error:      Run `npm install` if you're not sure. 
+2025-10-09 14:51:12.468 ERROR error:  
+2025-10-09 14:51:12.468 ERROR error:  *-> You might have a typo in one of your LESS files, etc. 
+2025-10-09 14:51:12.468 ERROR error:  
+2025-10-09 14:51:12.468 ERROR error:  *-> Or maybe you don't have permissions to access the `.tmp` directory? 
+2025-10-09 14:51:12.468 ERROR error:      e.g., `/home2/legalofe/public_html/lega/.tmp` ? 
+2025-10-09 14:51:12.468 ERROR error:  
+2025-10-09 14:51:12.468 ERROR error:      If you think this might be the case, try running: 
+2025-10-09 14:51:12.468 ERROR error:      sudo chown -R 1513 /home2/legalofe/public_html/lega/.tmp 
+2025-10-09 14:51:12.468 ERROR error:  
+2025-10-09 14:51:12.468 ERROR error:  *-> If you're still unsure, drop by https://sailsjs.com/support. 

@@ -1,0 +1,6 @@
+2025-10-02 20:20:21.684 ERROR error: Uncaught TypeError: Cannot read properties of undefined (reading 'Formazione') 
+2025-10-02 20:20:21.684 ERROR error: https://legalofe.com/min/production-1.5.11.min.js @ <1:8412> 
+2025-10-02 20:20:21.684 ERROR error: {} 
+2025-10-02 20:20:22.523 ERROR error: Uncaught TypeError: Cannot read properties of undefined (reading 'Formazione') 
+2025-10-02 20:20:22.523 ERROR error: https://legalofe.com/min/production-1.5.11.min.js @ <1:8412> 
+2025-10-02 20:20:22.523 ERROR error: {} 
